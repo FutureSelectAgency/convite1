@@ -1,0 +1,115 @@
+/* Fundo geral */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #001b38;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Caixa do convite */
+.convite {
+    width: 500px;
+    background: #021d40;
+    border: 2px solid #d4af37;
+    border-radius: 5px;
+    text-align: center;
+    color: #fff;
+    padding: 40px 30px;
+    position: relative;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+}
+
+/* Topo com o capelo */
+.capelo {
+    width: 140px;
+    margin: 0 auto 25px auto;
+    display: block;
+}
+
+/* Frase inicial */
+.frase-inicial {
+    font-style: italic;
+    font-size: 15px;
+    color: #d4af37;
+    margin-bottom: 30px;
+}
+
+/* Nome */
+.nome {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 32px;
+    margin: 10px 0 20px 0;
+    color: #ffffff;
+    border-top: 1px solid #d4af37;
+    border-bottom: 1px solid #d4af37;
+    display: inline-block;
+    padding: 8px 25px;
+}
+
+/* Mensagem */
+.mensagem {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 25px 0 30px 0;
+}
+
+/* Data e hora */
+.detalhes {
+    margin: 20px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+.data {
+    margin-bottom: 8px;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* Botões */
+.btn-local {
+    display: inline-block;
+    background: #d4af37;
+    color: #021d40;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+    margin: 5px;
+}
+
+.btn-local:hover {
+    background: #fff;
+    color: #001b38;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background: #25D366;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+    margin: 5px;
+}
+
+.btn-whatsapp:hover {
+    background: #1ebe57;
+}
+
+.icone {
+    color: #d4af37;
+    margin-right: 5px;
+}
